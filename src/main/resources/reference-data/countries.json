@@ -1,0 +1,1197 @@
+[
+  {
+    "code" : "AL",
+    "label" : "Albania",
+    "phone" : 355
+  },
+  {
+    "code" : "DZ",
+    "label" : "Algeria",
+    "phone" : 213
+  },
+  {
+    "code" : "AF",
+    "label" : "Afghanistan",
+    "phone" : 93
+  },
+  {
+    "code" : "AR",
+    "label" : "Argentina",
+    "phone" : 54
+  },
+  {
+    "code" : "AE",
+    "label" : "United Arab Emirates",
+    "phone" : 971
+  },
+  {
+    "code" : "AW",
+    "label" : "Aruba",
+    "phone" : 297
+  },
+  {
+    "code" : "OM",
+    "label" : "Oman",
+    "phone" : 968
+  },
+  {
+    "code" : "AZ",
+    "label" : "Azerbaijan",
+    "phone" : 994
+  },
+  {
+    "code" : "EG",
+    "label" : "Egypt",
+    "phone" : 20
+  },
+  {
+    "code" : "ET",
+    "label" : "Ethiopia",
+    "phone" : 251
+  },
+  {
+    "code" : "IE",
+    "label" : "Ireland",
+    "phone" : 353
+  },
+  {
+    "code" : "EE",
+    "label" : "Estonia",
+    "phone" : 372
+  },
+  {
+    "code" : "AD",
+    "label" : "Andorra",
+    "phone" : 376
+  },
+  {
+    "code" : "AO",
+    "label" : "Angola",
+    "phone" : 244
+  },
+  {
+    "code" : "AI",
+    "label" : "Anguilla",
+    "phone" : 1264
+  },
+  {
+    "code" : "AG",
+    "label" : "Antigua",
+    "phone" : 1268
+  },
+  {
+    "code" : "AT",
+    "label" : "Austria",
+    "phone" : 43
+  },
+  {
+    "code" : "AU",
+    "label" : "Australia",
+    "phone" : 61
+  },
+  {
+    "code" : "MO",
+    "label" : "Macau",
+    "phone" : 853
+  },
+  {
+    "code" : "BB",
+    "label" : "Barbados",
+    "phone" : 1246
+  },
+  {
+    "code" : "PG",
+    "label" : "Papua New Guinea",
+    "phone" : 675
+  },
+  {
+    "code" : "BS",
+    "label" : "The Bahamas",
+    "phone" : 1242
+  },
+  {
+    "code" : "PK",
+    "label" : "Pakistan",
+    "phone" : 92
+  },
+  {
+    "code" : "PY",
+    "label" : "Paraguay",
+    "phone" : 595
+  },
+  {
+    "code" : "PS",
+    "label" : "Palestine",
+    "phone" : 970
+  },
+  {
+    "code" : "BH",
+    "label" : "Bahrain",
+    "phone" : 973
+  },
+  {
+    "code" : "PA",
+    "label" : "Panama",
+    "phone" : 507
+  },
+  {
+    "code" : "BR",
+    "label" : "Brazil",
+    "phone" : 55
+  },
+  {
+    "code" : "BY",
+    "label" : "Belarus",
+    "phone" : 375
+  },
+  {
+    "code" : "BM",
+    "label" : "Bermuda",
+    "phone" : 1441
+  },
+  {
+    "code" : "BG",
+    "label" : "Bulgaria",
+    "phone" : 359
+  },
+  {
+    "code" : "MP",
+    "label" : "Northern Mariana Islands",
+    "phone" : 1670
+  },
+  {
+    "code" : "BJ",
+    "label" : "Benin",
+    "phone" : 229
+  },
+  {
+    "code" : "BE",
+    "label" : "Belgium",
+    "phone" : 32
+  },
+  {
+    "code" : "IS",
+    "label" : "Iceland",
+    "phone" : 354
+  },
+  {
+    "code" : "PR",
+    "label" : "Puerto Rico",
+    "phone" : 1
+  },
+  {
+    "code" : "PL",
+    "label" : "Poland",
+    "phone" : 48
+  },
+  {
+    "code" : "BA",
+    "label" : "Bosnia and Herzegovina",
+    "phone" : 387
+  },
+  {
+    "code" : "BO",
+    "label" : "Bolivia",
+    "phone" : 591
+  },
+  {
+    "code" : "BZ",
+    "label" : "Belize",
+    "phone" : 501
+  },
+  {
+    "code" : "PW",
+    "label" : "Palau",
+    "phone" : 680
+  },
+  {
+    "code" : "BW",
+    "label" : "Botswana",
+    "phone" : 267
+  },
+  {
+    "code" : "BT",
+    "label" : "Bhutan",
+    "phone" : 975
+  },
+  {
+    "code" : "BF",
+    "label" : "Burkina Faso",
+    "phone" : 226
+  },
+  {
+    "code" : "BI",
+    "label" : "Burundi",
+    "phone" : 257
+  },
+  {
+    "code" : "KP",
+    "label" : "North Korea",
+    "phone" : 850
+  },
+  {
+    "code" : "GQ",
+    "label" : "Equatorial Guinea",
+    "phone" : 240
+  },
+  {
+    "code" : "DK",
+    "label" : "Denmark",
+    "phone" : 45
+  },
+  {
+    "code" : "DE",
+    "label" : "Germany",
+    "phone" : 49
+  },
+  {
+    "code" : "TL",
+    "label" : "Timor-Leste",
+    "phone" : 670
+  },
+  {
+    "code" : "TG",
+    "label" : "Togo",
+    "phone" : 228
+  },
+  {
+    "code" : "DM",
+    "label" : "Dominica",
+    "phone" : 1767
+  },
+  {
+    "code" : "DO",
+    "label" : "Dominican Republic",
+    "phone" : 1809
+  },
+  {
+    "code" : "RU",
+    "label" : "Russia",
+    "phone" : 7
+  },
+  {
+    "code" : "EC",
+    "label" : "Ecuador",
+    "phone" : 593
+  },
+  {
+    "code" : "ER",
+    "label" : "Eritrea",
+    "phone" : 291
+  },
+  {
+    "code" : "FR",
+    "label" : "France",
+    "phone" : 33
+  },
+  {
+    "code" : "FO",
+    "label" : "Faroe Islands",
+    "phone" : 298
+  },
+  {
+    "code" : "PF",
+    "label" : "French Polynesia",
+    "phone" : 689
+  },
+  {
+    "code" : "GF",
+    "label" : "French Guiana",
+    "phone" : 594
+  },
+  {
+    "code" : "PM",
+    "label" : "Saint Pierre and Miquelon",
+    "phone" : 508
+  },
+  {
+    "code" : "VA",
+    "label" : "Vatican City",
+    "phone" : 39
+  },
+  {
+    "code" : "PH",
+    "label" : "Philippines",
+    "phone" : 63
+  },
+  {
+    "code" : "FJ",
+    "label" : "Fiji",
+    "phone" : 679
+  },
+  {
+    "code" : "FI",
+    "label" : "Finland",
+    "phone" : 358
+  },
+  {
+    "code" : "CV",
+    "label" : "Cape Verde",
+    "phone" : 238
+  },
+  {
+    "code" : "FK",
+    "label" : "Falkland Islands",
+    "phone" : 500
+  },
+  {
+    "code" : "GM",
+    "label" : "The Gambia",
+    "phone" : 220
+  },
+  {
+    "code" : "CG",
+    "label" : "Republic of the Congo",
+    "phone" : 242
+  },
+  {
+    "code" : "CD",
+    "label" : "Democratic Republic of the Congo",
+    "phone" : 243
+  },
+  {
+    "code" : "CO",
+    "label" : "Colombia",
+    "phone" : 57
+  },
+  {
+    "code" : "CR",
+    "label" : "Costa Rica",
+    "phone" : 506
+  },
+  {
+    "code" : "GD",
+    "label" : "Grenada",
+    "phone" : 1473
+  },
+  {
+    "code" : "GL",
+    "label" : "Greenland",
+    "phone" : 299
+  },
+  {
+    "code" : "GE",
+    "label" : "Georgia",
+    "phone" : 995
+  },
+  {
+    "code" : "GG",
+    "label" : "Guernsey",
+    "phone" : 44
+  },
+  {
+    "code" : "CU",
+    "label" : "Cuba",
+    "phone" : 53
+  },
+  {
+    "code" : "GP",
+    "label" : "Guadeloupe",
+    "phone" : 590
+  },
+  {
+    "code" : "GU",
+    "label" : "Guam",
+    "phone" : 1671
+  },
+  {
+    "code" : "GY",
+    "label" : "Guyana",
+    "phone" : 592
+  },
+  {
+    "code" : "KZ",
+    "label" : "Kazakhstan",
+    "phone" : 7
+  },
+  {
+    "code" : "HT",
+    "label" : "Haiti",
+    "phone" : 509
+  },
+  {
+    "code" : "KR",
+    "label" : "South Korea",
+    "phone" : 82
+  },
+  {
+    "code" : "NL",
+    "label" : "Netherlands",
+    "phone" : 31
+  },
+  {
+    "code" : "BQ",
+    "label" : "Bonaire, Sint Eustatius and Saba",
+    "phone" : 599
+  },
+  {
+    "code" : "ME",
+    "label" : "Montenegro",
+    "phone" : 382
+  },
+  {
+    "code" : "HN",
+    "label" : "Honduras",
+    "phone" : 504
+  },
+  {
+    "code" : "KI",
+    "label" : "Kiribati",
+    "phone" : 686
+  },
+  {
+    "code" : "DJ",
+    "label" : "Djibouti",
+    "phone" : 253
+  },
+  {
+    "code" : "KG",
+    "label" : "Kyrgyzstan",
+    "phone" : 996
+  },
+  {
+    "code" : "GN",
+    "label" : "Guinea",
+    "phone" : 224
+  },
+  {
+    "code" : "GW",
+    "label" : "Guinea-Bissau",
+    "phone" : 245
+  },
+  {
+    "code" : "CA",
+    "label" : "Canada",
+    "phone" : 1
+  },
+  {
+    "code" : "GH",
+    "label" : "Ghana",
+    "phone" : 233
+  },
+  {
+    "code" : "GA",
+    "label" : "Gabon",
+    "phone" : 241
+  },
+  {
+    "code" : "KH",
+    "label" : "Cambodia",
+    "phone" : 855
+  },
+  {
+    "code" : "CZ",
+    "label" : "Czech Republic",
+    "phone" : 420
+  },
+  {
+    "code" : "ZW",
+    "label" : "Zimbabwe",
+    "phone" : 263
+  },
+  {
+    "code" : "CM",
+    "label" : "Cameroon",
+    "phone" : 237
+  },
+  {
+    "code" : "QA",
+    "label" : "Qatar",
+    "phone" : 974
+  },
+  {
+    "code" : "KY",
+    "label" : "Cayman Islands",
+    "phone" : 1345
+  },
+  {
+    "code" : "KM",
+    "label" : "Comoros",
+    "phone" : 269
+  },
+  {
+    "code" : "XK",
+    "label" : "Kosovo",
+    "phone" : 381
+  },
+  {
+    "code" : "CI",
+    "label" : "Côte d'Ivoire",
+    "phone" : 225
+  },
+  {
+    "code" : "KW",
+    "label" : "Kuwait",
+    "phone" : 965
+  },
+  {
+    "code" : "HR",
+    "label" : "Croatia",
+    "phone" : 385
+  },
+  {
+    "code" : "KE",
+    "label" : "Kenya",
+    "phone" : 254
+  },
+  {
+    "code" : "CK",
+    "label" : "Cook Islands",
+    "phone" : 682
+  },
+  {
+    "code" : "CW",
+    "label" : "Curaçao",
+    "phone" : 599
+  },
+  {
+    "code" : "LV",
+    "label" : "Latvia",
+    "phone" : 371
+  },
+  {
+    "code" : "LS",
+    "label" : "Lesotho",
+    "phone" : 266
+  },
+  {
+    "code" : "LA",
+    "label" : "Laos",
+    "phone" : 856
+  },
+  {
+    "code" : "LB",
+    "label" : "Lebanon",
+    "phone" : 961
+  },
+  {
+    "code" : "LT",
+    "label" : "Lithuania",
+    "phone" : 370
+  },
+  {
+    "code" : "LR",
+    "label" : "Liberia",
+    "phone" : 231
+  },
+  {
+    "code" : "LY",
+    "label" : "Libya",
+    "phone" : 218
+  },
+  {
+    "code" : "LI",
+    "label" : "Liechtenstein",
+    "phone" : 423
+  },
+  {
+    "code" : "RE",
+    "label" : "Réunion",
+    "phone" : 262
+  },
+  {
+    "code" : "LU",
+    "label" : "Luxembourg",
+    "phone" : 352
+  },
+  {
+    "code" : "RW",
+    "label" : "Rwanda",
+    "phone" : 250
+  },
+  {
+    "code" : "RO",
+    "label" : "Romania",
+    "phone" : 40
+  },
+  {
+    "code" : "MG",
+    "label" : "Madagascar",
+    "phone" : 261
+  },
+  {
+    "code" : "IM",
+    "label" : "Isle Of Man",
+    "phone" : 44
+  },
+  {
+    "code" : "MV",
+    "label" : "Maldives",
+    "phone" : 960
+  },
+  {
+    "code" : "MT",
+    "label" : "Malta",
+    "phone" : 356
+  },
+  {
+    "code" : "MW",
+    "label" : "Malawi",
+    "phone" : 265
+  },
+  {
+    "code" : "MY",
+    "label" : "Malaysia",
+    "phone" : 60
+  },
+  {
+    "code" : "ML",
+    "label" : "Mali",
+    "phone" : 223
+  },
+  {
+    "code" : "MK",
+    "label" : "Macedonia",
+    "phone" : 389
+  },
+  {
+    "code" : "MH",
+    "label" : "Marshall Islands",
+    "phone" : 692
+  },
+  {
+    "code" : "MQ",
+    "label" : "Martinique",
+    "phone" : 596
+  },
+  {
+    "code" : "YT",
+    "label" : "Mayotte",
+    "phone" : 262
+  },
+  {
+    "code" : "MU",
+    "label" : "Mauritius",
+    "phone" : 230
+  },
+  {
+    "code" : "MR",
+    "label" : "Mauritania",
+    "phone" : 222
+  },
+  {
+    "code" : "US",
+    "label" : "United States",
+    "phone" : 1
+  },
+  {
+    "code" : "AS",
+    "label" : "American Samoa",
+    "phone" : 1684
+  },
+  {
+    "code" : "VI",
+    "label" : "US Virgin Islands",
+    "phone" : 1340
+  },
+  {
+    "code" : "MN",
+    "label" : "Mongolia",
+    "phone" : 976
+  },
+  {
+    "code" : "MS",
+    "label" : "Montserrat",
+    "phone" : 1664
+  },
+  {
+    "code" : "BD",
+    "label" : "Bangladesh",
+    "phone" : 880
+  },
+  {
+    "code" : "PE",
+    "label" : "Peru",
+    "phone" : 51
+  },
+  {
+    "code" : "FM",
+    "label" : "Federated States of Micronesia",
+    "phone" : 691
+  },
+  {
+    "code" : "MM",
+    "label" : "Myanmar",
+    "phone" : 95
+  },
+  {
+    "code" : "MD",
+    "label" : "Moldova",
+    "phone" : 373
+  },
+  {
+    "code" : "MA",
+    "label" : "Morocco",
+    "phone" : 212
+  },
+  {
+    "code" : "MC",
+    "label" : "Monaco",
+    "phone" : 377
+  },
+  {
+    "code" : "MZ",
+    "label" : "Mozambique",
+    "phone" : 258
+  },
+  {
+    "code" : "MX",
+    "label" : "Mexico",
+    "phone" : 52
+  },
+  {
+    "code" : "NA",
+    "label" : "Namibia",
+    "phone" : 264
+  },
+  {
+    "code" : "ZA",
+    "label" : "South Africa",
+    "phone" : 27
+  },
+  {
+    "code" : "SS",
+    "label" : "South Sudan",
+    "phone" : 211
+  },
+  {
+    "code" : "NR",
+    "label" : "Nauru",
+    "phone" : 674
+  },
+  {
+    "code" : "NI",
+    "label" : "Nicaragua",
+    "phone" : 505
+  },
+  {
+    "code" : "NP",
+    "label" : "Nepal",
+    "phone" : 977
+  },
+  {
+    "code" : "NE",
+    "label" : "Niger",
+    "phone" : 227
+  },
+  {
+    "code" : "NG",
+    "label" : "Nigeria",
+    "phone" : 234
+  },
+  {
+    "code" : "NU",
+    "label" : "Niue",
+    "phone" : 683
+  },
+  {
+    "code" : "NO",
+    "label" : "Norway",
+    "phone" : 47
+  },
+  {
+    "code" : "NF",
+    "label" : "Norfolk Island",
+    "phone" : 672
+  },
+  {
+    "code" : "PT",
+    "label" : "Portugal",
+    "phone" : 351
+  },
+  {
+    "code" : "JP",
+    "label" : "Japan",
+    "phone" : 81
+  },
+  {
+    "code" : "SE",
+    "label" : "Sweden",
+    "phone" : 46
+  },
+  {
+    "code" : "CH",
+    "label" : "Switzerland",
+    "phone" : 41
+  },
+  {
+    "code" : "SV",
+    "label" : "El Salvador",
+    "phone" : 503
+  },
+  {
+    "code" : "WS",
+    "label" : "Samoa",
+    "phone" : 685
+  },
+  {
+    "code" : "RS",
+    "label" : "Serbia",
+    "phone" : 381
+  },
+  {
+    "code" : "SL",
+    "label" : "Sierra Leone",
+    "phone" : 232
+  },
+  {
+    "code" : "SN",
+    "label" : "Senegal",
+    "phone" : 221
+  },
+  {
+    "code" : "CY",
+    "label" : "Cyprus",
+    "phone" : 357
+  },
+  {
+    "code" : "SC",
+    "label" : "Seychelles",
+    "phone" : 248
+  },
+  {
+    "code" : "SA",
+    "label" : "Saudi Arabia",
+    "phone" : 966
+  },
+  {
+    "code" : "BL",
+    "label" : "Saint Barthélemy",
+    "phone" : 590
+  },
+  {
+    "code" : "ST",
+    "label" : "Sao Tome and Principe",
+    "phone" : 239
+  },
+  {
+    "code" : "SH",
+    "label" : "Saint Helena",
+    "phone" : 290
+  },
+  {
+    "code" : "KN",
+    "label" : "Saint Kitts and Nevis",
+    "phone" : 1869
+  },
+  {
+    "code" : "LC",
+    "label" : "Saint Lucia",
+    "phone" : 1758
+  },
+  {
+    "code" : "MF",
+    "label" : "Saint Martin",
+    "phone" : 590
+  },
+  {
+    "code" : "SX",
+    "label" : "Sint Maarten",
+    "phone" : 599
+  },
+  {
+    "code" : "SM",
+    "label" : "San Marino",
+    "phone" : 378
+  },
+  {
+    "code" : "VC",
+    "label" : "Saint Vincent and the Grenadines",
+    "phone" : 1784
+  },
+  {
+    "code" : "LK",
+    "label" : "Sri Lanka",
+    "phone" : 94
+  },
+  {
+    "code" : "SK",
+    "label" : "Slovakia",
+    "phone" : 421
+  },
+  {
+    "code" : "SI",
+    "label" : "Slovenia",
+    "phone" : 386
+  },
+  {
+    "code" : "SZ",
+    "label" : "Swaziland",
+    "phone" : 268
+  },
+  {
+    "code" : "SD",
+    "label" : "Sudan",
+    "phone" : 249
+  },
+  {
+    "code" : "SR",
+    "label" : "Suriname",
+    "phone" : 597
+  },
+  {
+    "code" : "SB",
+    "label" : "Solomon Islands",
+    "phone" : 677
+  },
+  {
+    "code" : "SO",
+    "label" : "Somalia",
+    "phone" : 252
+  },
+  {
+    "code" : "TJ",
+    "label" : "Tajikistan",
+    "phone" : 992
+  },
+  {
+    "code" : "TW",
+    "label" : "Taiwan",
+    "phone" : 886
+  },
+  {
+    "code" : "TH",
+    "label" : "Thailand",
+    "phone" : 66
+  },
+  {
+    "code" : "TZ",
+    "label" : "Tanzania",
+    "phone" : 255
+  },
+  {
+    "code" : "TO",
+    "label" : "Tonga",
+    "phone" : 676
+  },
+  {
+    "code" : "TC",
+    "label" : "Turks and Caicos Islands",
+    "phone" : 1649
+  },
+  {
+    "code" : "TT",
+    "label" : "Trinidad and Tobago",
+    "phone" : 1868
+  },
+  {
+    "code" : "TN",
+    "label" : "Tunisia",
+    "phone" : 216
+  },
+  {
+    "code" : "TV",
+    "label" : "Tuvalu",
+    "phone" : 688
+  },
+  {
+    "code" : "TR",
+    "label" : "Turkey",
+    "phone" : 90
+  },
+  {
+    "code" : "TM",
+    "label" : "Turkmenistan",
+    "phone" : 993
+  },
+  {
+    "code" : "TK",
+    "label" : "Tokelau",
+    "phone" : 690
+  },
+  {
+    "code" : "WF",
+    "label" : "Wallis and Futuna",
+    "phone" : 681
+  },
+  {
+    "code" : "VU",
+    "label" : "Vanuatu",
+    "phone" : 678
+  },
+  {
+    "code" : "GT",
+    "label" : "Guatemala",
+    "phone" : 502
+  },
+  {
+    "code" : "VE",
+    "label" : "Venezuela",
+    "phone" : 58
+  },
+  {
+    "code" : "BN",
+    "label" : "Brunei",
+    "phone" : 673
+  },
+  {
+    "code" : "UG",
+    "label" : "Uganda",
+    "phone" : 256
+  },
+  {
+    "code" : "UA",
+    "label" : "Ukraine",
+    "phone" : 380
+  },
+  {
+    "code" : "UY",
+    "label" : "Uruguay",
+    "phone" : 598
+  },
+  {
+    "code" : "UZ",
+    "label" : "Uzbekistan",
+    "phone" : 998
+  },
+  {
+    "code" : "GR",
+    "label" : "Greece",
+    "phone" : 30
+  },
+  {
+    "code" : "ES",
+    "label" : "Spain",
+    "phone" : 34
+  },
+  {
+    "code" : "EH",
+    "label" : "Western Sahara",
+    "phone" : 212
+  },
+  {
+    "code" : "HK",
+    "label" : "Hong Kong",
+    "phone" : 852
+  },
+  {
+    "code" : "SG",
+    "label" : "Singapore",
+    "phone" : 65
+  },
+  {
+    "code" : "NC",
+    "label" : "New Caledonia",
+    "phone" : 687
+  },
+  {
+    "code" : "NZ",
+    "label" : "New Zealand",
+    "phone" : 64
+  },
+  {
+    "code" : "HU",
+    "label" : "Hungary",
+    "phone" : 36
+  },
+  {
+    "code" : "SY",
+    "label" : "Syria",
+    "phone" : 963
+  },
+  {
+    "code" : "JM",
+    "label" : "Jamaica",
+    "phone" : 1876
+  },
+  {
+    "code" : "AM",
+    "label" : "Armenia",
+    "phone" : 374
+  },
+  {
+    "code" : "YE",
+    "label" : "Yemen",
+    "phone" : 967
+  },
+  {
+    "code" : "IQ",
+    "label" : "Iraq",
+    "phone" : 964
+  },
+  {
+    "code" : "IR",
+    "label" : "Iran",
+    "phone" : 98
+  },
+  {
+    "code" : "IL",
+    "label" : "Israel",
+    "phone" : 972
+  },
+  {
+    "code" : "IT",
+    "label" : "Italy",
+    "phone" : 39
+  },
+  {
+    "code" : "IN",
+    "label" : "India",
+    "phone" : 91
+  },
+  {
+    "code" : "ID",
+    "label" : "Indonesia",
+    "phone" : 62
+  },
+  {
+    "code" : "GB",
+    "label" : "United Kingdom",
+    "phone" : 44
+  },
+  {
+    "code" : "VG",
+    "label" : "British Virgin Islands",
+    "phone" : 1284
+  },
+  {
+    "code" : "IO",
+    "label" : "British Indian Ocean Territory",
+    "phone" : 246
+  },
+  {
+    "code" : "JO",
+    "label" : "Jordan",
+    "phone" : 962
+  },
+  {
+    "code" : "VN",
+    "label" : "Vietnam",
+    "phone" : 84
+  },
+  {
+    "code" : "ZM",
+    "label" : "Zambia",
+    "phone" : 260
+  },
+  {
+    "code" : "JE",
+    "label" : "Jersey",
+    "phone" : 44
+  },
+  {
+    "code" : "TD",
+    "label" : "Chad",
+    "phone" : 235
+  },
+  {
+    "code" : "GI",
+    "label" : "Gibraltar",
+    "phone" : 350
+  },
+  {
+    "code" : "CL",
+    "label" : "Chile",
+    "phone" : 56
+  },
+  {
+    "code" : "CF",
+    "label" : "Central African Republic",
+    "phone" : 236
+  },
+  {
+    "code" : "CN",
+    "label" : "China",
+    "phone" : 86
+  }
+]
